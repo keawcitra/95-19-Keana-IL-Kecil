@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="id" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda | Setara: Kampanye SDG 5</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body id="atas">
+
+    <input type="checkbox" id="masuk">
+    <div class="layar-pembuka">
+        <div class="isi-pembuka">
+            <span class="label-pil">Kampanye SDGs ke-5 &middot; Kesetaraan Gender</span>
+            <p class="judul-besar"><span class="baris-satu">Setara</span><span class="baris-dua">Itu Hak!</span></p>
+            <p class="kalimat-pembuka">Let gender be a part of our identity,<br>never the limit of our possibilities.</p>
+            <label for="masuk" class="tombol-masuk">Masuk <i class="fas fa-arrow-right"></i></label>
+            <span class="nama-pembuat">Keana 95/19</span>
+        </div>
+    </div>
+    <script>
+        try {
+            var cekMasuk = document.getElementById("masuk");
+            if (sessionStorage.getItem("sudahMasuk")) {
+                document.documentElement.classList.add("langsung");
+                cekMasuk.checked = true;
+            }
+            cekMasuk.addEventListener("change", function () {
+                sessionStorage.setItem("sudahMasuk", "1");
+            });
+        } catch (e) {}
+    </script>
+
+    <svg class="simpanan" width="0" height="0" aria-hidden="true">
+        <defs>
+            <symbol id="sayap" viewBox="0 0 50 70">
+                <path d="M50 32 C34 2 2 -2 3 20 C4 34 28 38 50 34 Z" fill="currentColor"/>
+                <path d="M50 36 C30 38 10 50 18 64 C28 72 46 56 50 38 Z" fill="currentColor" opacity="0.8"/>
+                <circle cx="16" cy="17" r="4" fill="#ffffff" opacity="0.8"/>
+                <circle cx="27" cy="54" r="3" fill="#ffffff" opacity="0.8"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <div class="langit" aria-hidden="true">
+        <span class="sinar-cahaya"></span>
+        <span class="sinar-cahaya"></span>
+        <span class="sinar-cahaya"></span>
+        <span class="sinar-cahaya"></span>
+        <span class="sinar-cahaya"></span>
+        <span class="sinar-cahaya"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+        <span class="kilau"></span>
+    </div>
+
+    <div class="halaman">
+
+    <div class="header-gambar">
+        <img src="header.jpg" alt="Header website: SDGs ke-5 Kesetaraan Gender">
+    </div>
+
+    <nav class="navbar">
+        <div class="wadah">
+            <a href="index.html" class="logo">
+                <span class="logo-badge"><i class="fas fa-venus-mars"></i></span>
+                Setara
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger" title="Buka menu"><i class="fas fa-bars"></i></label>
+
+            <ul class="menu">
+                <li><a href="index.html" class="aktif">Beranda</a></li>
+                <li class="dropdown">
+                    <a href="ips.html">IPS <i class="fas fa-caret-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="ips.html#pengertian">Pengertian SDGs</a></li>
+                        <li><a href="ips.html#jenis">Jenis SDGs</a></li>
+                        <li><a href="ips.html#tujuan">Tujuan dan Ciri-ciri</a></li>
+                        <li><a href="ips.html#pengukur">Pengukur Keberhasilan</a></li>
+                        <li><a href="ips.html#dampak">Dampak Positif dan Negatif</a></li>
+                    </ul>
+                </li>
+                <li><a href="poster.html">Poster Ajakan</a></li>
+                <li class="dropdown">
+                    <a href="ppkn.html">PPKn <i class="fas fa-caret-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="ppkn.html">Pengertian dan SDGs Pilihanku</a></li>
+                        <li><a href="permasalahan.html">Permasalahan di Sekitarku</a></li>
+                        <li><a href="pancasila.html">Hubungan dengan Pancasila</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="kerjasama.html">Kerja Sama <i class="fas fa-caret-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="kerjasama.html#bilateral">Bilateral</a></li>
+                        <li><a href="kerjasama.html#regional">Regional</a></li>
+                        <li><a href="kerjasama.html#multilateral">Multilateral</a></li>
+                        <li><a href="kerjasama.html#tantangan">Tantangan dan Potensi</a></li>
+                    </ul>
+                </li>
+                <li><a href="perkenalan.html">Tentang Saya</a></li>
+                <li><a href="sumber.html">Daftar Pustaka</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="wadah">
+            <div class="papan papan-hero">
+                <div class="hero-teks">
+                    <span class="label-pil">Kampanye SDGs ke-5 &middot; Keana 95/19</span>
+                    <h1 class="judul-besar"><span class="baris-satu">Setara</span><span class="baris-dua">Itu Hak!</span></h1>
+                    <div class="pita-sub"><span>Laki-laki Bisa, Perempuan Juga Bisa!</span></div>
+
+                    <div class="stiker kotak-apa">
+                        <span class="tab tab-pink">Apa itu Kesetaraan Gender?</span>
+                        <span class="kaca-pembesar"><i class="fas fa-magnifying-glass"></i></span>
+                        <p>Perempuan dan laki-laki punya hak, kesempatan, dan martabat yang sama. Yuk, kenali SDGs dan mulai wujudkan kesetaraan gender dari lingkungan terdekat kita: rumah, sekolah, dan teman sebaya.</p>
+                    </div>
+
+                    <div class="tombol-tombol">
+                        <a href="ppkn.html#pilihanku" class="tombol"><i class="fas fa-venus-mars"></i> Kenali SDG 5</a>
+                        <a href="poster.html" class="tombol biru"><i class="fas fa-image"></i> Lihat Poster Kampanye</a>
+                    </div>
+                </div>
+
+                <div class="area-ilustrasi">
+                    <div class="halo"></div>
+                    <div class="lengkung">
+                        <div class="lengkung-dalam">
+                            <img src="cartoon.jpg" alt="Gambar kartun kampanye kesetaraan gender" class="ilustrasi">
+                        </div>
+                    </div>
+                    <span class="pita">Laki-laki bisa, Perempuan juga bisa!</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bagian" id="apa-itu-sdgs">
+        <div class="wadah">
+            <div class="judul-tengah"><h2 class="tab tab-besar">Apa Itu SDGs?</h2></div>
+
+            <div class="baris-sdgs">
+                <div class="stiker kotak-sdgs">
+                    <span class="kaca-pembesar biru"><i class="fas fa-earth-asia"></i></span>
+                    <p><strong>SDGs (Sustainable Development Goals)</strong> atau <strong>Tujuan Pembangunan Berkelanjutan</strong> adalah rencana aksi global yang disepakati negara-negara anggota PBB pada tahun 2015.</p>
+                    <p>Tujuannya mengakhiri kemiskinan, mengurangi kesenjangan, dan melindungi bumi, dengan prinsip <span class="sorot">"tidak ada seorang pun yang tertinggal"</span>.</p>
+                </div>
+
+                <div class="catatan">
+                    <span class="catatan-judul">Tahukah</span>
+                    <span class="angka-besar">17</span>
+                    <p>Tujuan besar yang saling berhubungan</p>
+                </div>
+                <div class="catatan biru">
+                    <span class="catatan-judul">Kamu?</span>
+                    <span class="angka-besar">169</span>
+                    <p>Target yang lebih rinci</p>
+                </div>
+                <div class="catatan kuning">
+                    <span class="catatan-judul">Targetnya</span>
+                    <span class="angka-besar">2030</span>
+                    <p>Tahun semua tujuan ingin dicapai</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bagian">
+        <div class="wadah">
+            <div class="papan papan-biru">
+                <div class="judul-tengah"><h2 class="tab tab-besar">17 Tujuan SDGs</h2></div>
+                <p class="keterangan">Ke-17 tujuan ini saling berhubungan. Misalnya, kesetaraan gender (SDG 5) membantu tercapainya pendidikan berkualitas (SDG 4) dan pekerjaan layak (SDG 8). Arahkan kursor ke kotak untuk membalik dan melihat penjelasannya.</p>
+                <div class="grid-sdgs">
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">1</span>
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span class="nama">Tanpa Kemiskinan</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 1</span>
+                                <p>Mengakhiri kemiskinan dalam segala bentuk di mana pun.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">2</span>
+                                <i class="fas fa-bowl-food"></i>
+                                <span class="nama">Tanpa Kelaparan</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 2</span>
+                                <p>Menghapus kelaparan dan memastikan semua orang mendapat makanan bergizi.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">3</span>
+                                <i class="fas fa-heart-pulse"></i>
+                                <span class="nama">Kehidupan Sehat dan Sejahtera</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 3</span>
+                                <p>Menjamin hidup sehat dan sejahtera untuk semua usia.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">4</span>
+                                <i class="fas fa-book-open"></i>
+                                <span class="nama">Pendidikan Berkualitas</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 4</span>
+                                <p>Pendidikan yang adil, inklusif, dan bermutu bagi semua anak.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="ppkn.html#pilihanku" class="sdg pilihan">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">5</span>
+                                <i class="fas fa-venus-mars"></i>
+                                <span class="nama">Kesetaraan Gender</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <p>Mewujudkan kesetaraan gender dan memberdayakan perempuan serta anak perempuan.</p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">6</span>
+                                <i class="fas fa-droplet"></i>
+                                <span class="nama">Air Bersih dan Sanitasi Layak</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 6</span>
+                                <p>Air bersih dan sanitasi yang layak untuk semua orang.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">7</span>
+                                <i class="fas fa-solar-panel"></i>
+                                <span class="nama">Energi Bersih dan Terjangkau</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 7</span>
+                                <p>Energi yang murah, andal, dan ramah lingkungan untuk semua.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">8</span>
+                                <i class="fas fa-briefcase"></i>
+                                <span class="nama">Pekerjaan Layak dan Pertumbuhan Ekonomi</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 8</span>
+                                <p>Ekonomi yang tumbuh dan pekerjaan layak bagi semua orang.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">9</span>
+                                <i class="fas fa-industry"></i>
+                                <span class="nama">Industri, Inovasi, dan Infrastruktur</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 9</span>
+                                <p>Membangun infrastruktur tangguh dan mendorong inovasi.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">10</span>
+                                <i class="fas fa-scale-balanced"></i>
+                                <span class="nama">Berkurangnya Kesenjangan</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 10</span>
+                                <p>Mengurangi kesenjangan di dalam negara dan antarnegara.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">11</span>
+                                <i class="fas fa-city"></i>
+                                <span class="nama">Kota dan Permukiman Berkelanjutan</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 11</span>
+                                <p>Kota yang aman, nyaman, dan ramah bagi semua warganya.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">12</span>
+                                <i class="fas fa-recycle"></i>
+                                <span class="nama">Konsumsi dan Produksi Bertanggung Jawab</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 12</span>
+                                <p>Memakai sumber daya secukupnya dan mengurangi sampah.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">13</span>
+                                <i class="fas fa-earth-asia"></i>
+                                <span class="nama">Penanganan Perubahan Iklim</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 13</span>
+                                <p>Bertindak cepat melawan perubahan iklim dan dampaknya.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">14</span>
+                                <i class="fas fa-fish"></i>
+                                <span class="nama">Ekosistem Lautan</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 14</span>
+                                <p>Menjaga laut dan makhluk hidup di dalamnya tetap lestari.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">15</span>
+                                <i class="fas fa-tree"></i>
+                                <span class="nama">Ekosistem Daratan</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 15</span>
+                                <p>Melindungi hutan, tanah, dan keanekaragaman hayati di darat.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">16</span>
+                                <i class="fas fa-dove"></i>
+                                <span class="nama">Perdamaian, Keadilan, dan Kelembagaan Tangguh</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 16</span>
+                                <p>Masyarakat yang damai, adil, dan lembaga yang bisa dipercaya.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sdg" tabindex="0">
+                        <div class="sdg-dalam">
+                            <div class="sdg-depan">
+                                <span class="no">17</span>
+                                <i class="fas fa-handshake"></i>
+                                <span class="nama">Kemitraan untuk Mencapai Tujuan</span>
+                            </div>
+                            <div class="sdg-belakang">
+                                <span class="no">SDG 17</span>
+                                <p>Kerja sama semua negara dan pihak untuk mencapai SDGs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bagian">
+        <div class="wadah">
+            <div class="kutipan">
+                <span class="kutipan-ikon"><i class="fas fa-quote-left"></i></span>
+                <div class="gelembung">
+                    <p class="kutipan-judul">"Gender equality is your issue too."</p>
+                    <p class="kutipan-sumber">Emma Watson, pidato kampanye HeForShe di PBB (2014)</p>
+                    <p>Kesetaraan gender bukan hanya soal hak perempuan. Laki-laki juga dirugikan oleh stereotip, dan laki-laki juga ikut berperan mewujudkan dunia yang adil untuk semua orang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bagian">
+        <div class="wadah">
+            <div class="papan papan-pink">
+                <div class="judul-tengah"><h2 class="tab tab-besar">Stereotip atau Setara?</h2></div>
+                <p class="keterangan">Stereotip gender adalah anggapan bahwa seseorang harus bersikap atau memilih sesuatu hanya karena ia perempuan atau laki-laki. Yuk, ubah cara pandang kita!</p>
+
+                <div class="banding">
+                    <div class="panel stereotip">
+                        <div class="panel-judul">
+                            <span class="label-banding gelap">STEREOTIP <i class="fas fa-circle-xmark"></i></span>
+                            <span class="sub-label">Gelap: ketidaksetaraan gender</span>
+                        </div>
+                        <ul>
+                            <li><i class="fas fa-xmark"></i> "Cowok nggak boleh nangis."</li>
+                            <li><i class="fas fa-xmark"></i> "Perempuan nggak perlu sekolah tinggi-tinggi."</li>
+                            <li><i class="fas fa-xmark"></i> "Nyapu dan masak itu tugas anak perempuan."</li>
+                            <li><i class="fas fa-xmark"></i> "Insinyur dan pilot itu pekerjaan laki-laki."</li>
+                        </ul>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="panel setara">
+                        <div class="panel-judul">
+                            <span class="label-banding terang">SETARA <i class="fas fa-circle-check"></i></span>
+                            <span class="sub-label">Terang: kesetaraan gender</span>
+                        </div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Semua orang boleh menunjukkan perasaannya.</li>
+                            <li><i class="fas fa-check"></i> Semua anak berhak sekolah setinggi-tingginya.</li>
+                            <li><i class="fas fa-check"></i> Pekerjaan rumah dikerjakan bersama-sama.</li>
+                            <li><i class="fas fa-check"></i> Semua orang bebas memilih cita-citanya.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bagian">
+        <div class="wadah">
+            <div class="grid-huruf">
+                <div class="huruf-kartu pink">
+                    <span class="huruf">S</span>
+                    <h3>Sama-sama Berbagi</h3>
+                    <p>Pekerjaan rumah dikerjakan bersama, bukan hanya oleh anak perempuan.</p>
+                    <span class="huruf-ikon"><i class="fas fa-broom"></i></span>
+                </div>
+                <div class="huruf-kartu kuning">
+                    <span class="huruf">E</span>
+                    <h3>Enyahkan Stereotip</h3>
+                    <p>Tidak ada pekerjaan atau hobi yang khusus untuk satu jenis kelamin.</p>
+                    <span class="huruf-ikon"><i class="fas fa-ban"></i></span>
+                </div>
+                <div class="huruf-kartu biru">
+                    <span class="huruf">T</span>
+                    <h3>Tegur dengan Sopan</h3>
+                    <p>Berani menegur candaan yang merendahkan perempuan maupun laki-laki.</p>
+                    <span class="huruf-ikon"><i class="fas fa-comment-dots"></i></span>
+                </div>
+                <div class="huruf-kartu pink">
+                    <span class="huruf">A</span>
+                    <h3>Ajak Semua Memimpin</h3>
+                    <p>Ketua dipilih karena kemampuan, dan semua dapat giliran memimpin.</p>
+                    <span class="huruf-ikon"><i class="fas fa-crown"></i></span>
+                </div>
+                <div class="huruf-kartu kuning">
+                    <span class="huruf">R</span>
+                    <h3>Raih Pendidikan</h3>
+                    <p>Semua anak berhak sekolah setinggi-tingginya dan memilih cita-citanya.</p>
+                    <span class="huruf-ikon"><i class="fas fa-graduation-cap"></i></span>
+                </div>
+                <div class="huruf-kartu biru">
+                    <span class="huruf">A</span>
+                    <h3>Awali dari Diri Sendiri</h3>
+                    <p>Perubahan besar dimulai dari kebiasaan kecil kita setiap hari.</p>
+                    <span class="huruf-ikon"><i class="fas fa-heart"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </div>
+
+    <div class="kupu-kupu" aria-hidden="true">
+        <svg class="kupu k1" viewBox="0 0 100 70"><g class="sayap"><use href="#sayap" width="50" height="70"/></g><g class="sayap"><use href="#sayap" width="50" height="70" transform="translate(100 0) scale(-1 1)"/></g><rect x="48" y="16" width="4" height="38" rx="2" fill="#4a2340"/></svg>
+        <svg class="kupu k2" viewBox="0 0 100 70"><g class="sayap"><use href="#sayap" width="50" height="70"/></g><g class="sayap"><use href="#sayap" width="50" height="70" transform="translate(100 0) scale(-1 1)"/></g><rect x="48" y="16" width="4" height="38" rx="2" fill="#4a2340"/></svg>
+        <svg class="kupu k3" viewBox="0 0 100 70"><g class="sayap"><use href="#sayap" width="50" height="70"/></g><g class="sayap"><use href="#sayap" width="50" height="70" transform="translate(100 0) scale(-1 1)"/></g><rect x="48" y="16" width="4" height="38" rx="2" fill="#4a2340"/></svg>
+        <svg class="kupu k4" viewBox="0 0 100 70"><g class="sayap"><use href="#sayap" width="50" height="70"/></g><g class="sayap"><use href="#sayap" width="50" height="70" transform="translate(100 0) scale(-1 1)"/></g><rect x="48" y="16" width="4" height="38" rx="2" fill="#4a2340"/></svg>
+        <svg class="kupu k5" viewBox="0 0 100 70"><g class="sayap"><use href="#sayap" width="50" height="70"/></g><g class="sayap"><use href="#sayap" width="50" height="70" transform="translate(100 0) scale(-1 1)"/></g><rect x="48" y="16" width="4" height="38" rx="2" fill="#4a2340"/></svg>
+    </div>
+
+    <a href="#atas" class="ke-atas" title="Kembali ke atas"><i class="fas fa-arrow-up"></i></a>
+
+</body>
+</html>
